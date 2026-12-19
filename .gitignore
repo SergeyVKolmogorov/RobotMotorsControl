@@ -1,0 +1,20 @@
+# Журналы полетов и экспортированные таблицы
+BlackBox.log
+*.log
+*.csv
+
+# Временные файлы состояния и FIFO
+drone_state.*.env
+drone_cmd.*
+*.tmp
+
+# Кэш Python
+__pycache__/
+*.py[cod]
+
+# Системные и редакторские файлы
+.DS_Store
+.vscode/
+.idea/
+*.swp
+
