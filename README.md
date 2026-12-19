@@ -1,7 +1,5 @@
 # RobotMotorsControl
 
-Russian
-
 # Mark 4 7" Propulsion Control & BlackBox Logger (`drone_ctl.sh`)
 
 Интерактивный Bash-скрипт для управления силовой установкой квадрокоптера и непрерывного логирования телеметрии в `BlackBox.log` в среде **Termux** на **Android 13 без root**.
@@ -111,8 +109,6 @@ date time lat lon dist_home_m sats vbat_V curr_A alt_m link armed throttle m1 m2
 
 - Команда `MSP_SET_MOTOR` (`214`) напрямую задает значения каналов моторов в обход стабилизации полетного контроллера. Любые стендовые проверки выполняйте строго **со снятыми 7-дюймовыми пропеллерами**.
 - Выход `MATEKSYS Micro BEC 12S` настройте на `5 В` перед подключением к питанию бортовой электроники.
-
-English
 
 ## English Summary
 
