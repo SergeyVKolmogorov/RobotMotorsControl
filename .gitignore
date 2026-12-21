@@ -1,0 +1,7 @@
+BlackBox.log
+BlackBox*.csv
+drone_telem.dat
+drone_telem.dat.tmp
+__pycache__/
+*.py[cod]
+.DS_Store
